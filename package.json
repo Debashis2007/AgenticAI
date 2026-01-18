@@ -1,0 +1,50 @@
+{
+  "name": "agentic-ai",
+  "version": "1.0.0",
+  "description": "Complete implementation of agentic AI patterns with documentation and examples",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/index.ts",
+    "test": "jest",
+    "lint": "eslint src/**/*.ts",
+    "format": "prettier --write \"src/**/*.ts\" \"examples/**/*.ts\"",
+    "example:customer-service": "ts-node examples/1_customer_service.ts",
+    "example:research": "ts-node examples/2_research_analysis.ts",
+    "example:collaboration": "ts-node examples/3_collaboration.ts",
+    "example:learning": "ts-node examples/4_learning_agent.ts",
+    "example:planning": "ts-node examples/5_planning_agent.ts"
+  },
+  "keywords": [
+    "ai",
+    "agents",
+    "reasoning",
+    "planning",
+    "tool-use",
+    "llm",
+    "autonomous",
+    "decision-making",
+    "multi-agent"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.0",
+    "@types/node": "^20.0.0",
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "eslint": "^8.0.0",
+    "jest": "^29.5.0",
+    "prettier": "^3.0.0",
+    "ts-jest": "^29.1.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
